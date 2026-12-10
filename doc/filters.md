@@ -83,8 +83,8 @@ possible both at capture and extraction time, by leveraging
 on the PF_RING FT support, which uses in turn the nDPI library.
 
 ::: info
-n2disk 10/40/100G already includes a PF_RING FT license. n2disk 1/5G instead
-require a PF_RING FT license for enabling Layer 7 indexing/filtering.
+n2disk 10G and 100G already include a PF_RING FT license. n2disk 1G instead
+requires a PF_RING FT license for enabling Layer 7 indexing/filtering.
 :::
 
 ### Capture Filters {#id1}
