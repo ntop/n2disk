@@ -87,10 +87,6 @@ n2disk 10G and 100G already include a PF_RING FT license. n2disk 1G instead
 requires a PF_RING FT license for enabling Layer 7 indexing/filtering.
 :::
 
-::: warning
-The nDPI shared library (*libndpi.so*) is required in order to enable L7 indexing and filtering.
-:::
-
 ### Capture Filters {#id1}
 
 In order to enable L7 filtering at capture time, all you need to do
